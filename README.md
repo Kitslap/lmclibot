@@ -20,7 +20,9 @@ without the terminal.
   them where you left off. Each robot has its own color; "New Orchestrator" opens one more robot to run two
   jobs side by side.
 - **Agent mode.** A long task is split into sectors handed to sub-agents (mini-robots appear around the
-  head), then reviewed before it comes back to you.
+  head), then reviewed before it comes back to you. The main agent, the Orchestrator, comes with a profile
+  of your choice: "Vibe coding" (a worker and a reviewer) or "Advanced vibe coding" (plus a researcher and
+  security, design, architecture and infrastructure specialists), in the language of the installation.
 - **Mixed team.** An orchestrator on one engine can hand sub-agents to another (a worker on Codex, a reviewer
   on Claude…), each with a fallback engine. Delegated sub-agents show in the swarm like the others. Off by
   default, set in the Mixed team window.
@@ -38,8 +40,9 @@ without the terminal.
 ## Five engines
 
 LMClibot has no intelligence of its own and asks for no API key: it drives an agent already installed and
-signed in on your machine. At first launch it detects the five engines and offers to install and sign in to
-the missing ones, with each vendor's official command. You then pick the engine of each **new** session in the
+signed in on your machine. At first launch it checks the foundation (Node.js/npm, uv, Git Bash), detects the
+five engines and offers to install and sign in to what is missing, with each vendor's official command. Each
+engine starts on its default model, which you can change from the bubble. You then pick the engine of each **new** session in the
 Sessions window ("Engine" button). A session always keeps its engine.
 
 | | Claude Code | Copilot CLI | Codex CLI | Antigravity CLI | Mistral Vibe |
