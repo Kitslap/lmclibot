@@ -4,6 +4,8 @@
 
 **Your desktop AI agent, driving Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI or Mistral Vibe for you.**
 
+<video src='https://github.com/user-attachments/assets/3f8c78f4-116f-48a5-8d3e-c1222b508d0c' width=100%/>></video>
+
 LMClibot is a small robot that floats above your Windows desktop. You give it a task in its bubble: it has
 the command-line agent you already use carry it out, shows you the answer
 as it comes, and stops you when a command deserves your say before it runs. All the power of the agent,
