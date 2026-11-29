@@ -2,10 +2,10 @@
 
 # LMClibot
 
-**Your desktop AI agent, driving Claude Code or GitHub Copilot CLI for you.**
+**Your desktop AI agent, driving Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI or Mistral Vibe for you.**
 
 LMClibot is a small robot that floats above your Windows desktop. You give it a task in its bubble: it has
-the command-line agent you already use (Claude Code or GitHub Copilot CLI) carry it out, shows you the answer
+the command-line agent you already use carry it out, shows you the answer
 as it comes, and stops you when a command deserves your say before it runs. All the power of the agent,
 without the terminal.
 
@@ -21,6 +21,9 @@ without the terminal.
   jobs side by side.
 - **Agent mode.** A long task is split into sectors handed to sub-agents (mini-robots appear around the
   head), then reviewed before it comes back to you.
+- **Mixed team.** An orchestrator on one engine can hand sub-agents to another (a worker on Codex, a reviewer
+  on Claude…), each with a fallback engine. Delegated sub-agents show in the swarm like the others. Off by
+  default, set in the Mixed team window.
 - **Choose what the agent sees.** Menus for sub-agents, MCP servers, skills and the model, right in the
   bubble. Every unchecked box is a real restriction for the agent.
 - **Auto mode, with a guard.** The agent keeps going without asking, but dangerous commands (recursive
@@ -32,29 +35,35 @@ without the terminal.
 - **English or French interface**, following Windows by default, changeable in Settings. Everything
   LMClibot shows or sends to the agent follows that choice.
 
-## Claude Code and GitHub Copilot CLI
+## Five engines
 
 LMClibot has no intelligence of its own and asks for no API key: it drives an agent already installed and
-signed in on your machine. At first launch it detects both; you then pick the engine of each **new** session
-in the Sessions window ("Engine" button). A session always keeps its engine.
+signed in on your machine. At first launch it detects the five engines and offers to install and sign in to
+the missing ones, with each vendor's official command. You then pick the engine of each **new** session in the
+Sessions window ("Engine" button). A session always keeps its engine.
 
-| | Claude Code | GitHub Copilot CLI |
-|---|---|---|
-| Bubble, sessions, resume, Stop | yes | yes |
-| Agent mode and sub-agents | yes | yes |
-| MCP servers added in LMClibot | yes | yes |
-| Skills | yes | yes: its own, plus your checked Claude skills |
-| Auto mode with guard | yes | yes |
-| Presentation mode | yes | yes |
-| Dispatch to your phone, plugin catalogs, claude.ai connectors | yes | no (specific to Claude Code) |
+| | Claude Code | Copilot CLI | Codex CLI | Antigravity CLI | Mistral Vibe |
+|---|---|---|---|---|---|
+| Bubble, sessions, resume, Stop | yes | yes | yes | yes | yes |
+| Auto mode with guard | yes | yes | yes | yes | yes |
+| Mixed team orchestrator | yes | yes | yes | yes | yes (not in supervised mode) |
+| Skills and agents created in LMClibot | yes | yes | delegated agents only | yes | yes |
+| Open the session in a terminal | yes | yes | read-only | yes | yes |
+| Dispatch to your phone, plugin catalogs, claude.ai connectors | yes | no | no | no | no |
+
+Each sub-agent has one model per engine: it takes the model of the engine it runs on, and a warning triangle
+says when that engine has none.
 
 ## Requirements
 
 - Windows 10 or 11 (64-bit). The installer adds WebView2 if it is missing.
-- At least one of the two agents, installed and signed in to your account:
+- At least one of the five agents, installed and signed in to your account (the setup can do both for you):
   - [Claude Code](https://docs.anthropic.com/claude-code) (Anthropic account);
   - [GitHub Copilot CLI](https://docs.github.com/copilot): `npm install -g @github/copilot`, then
-    `copilot login` (any Copilot plan, the free one included, is enough).
+    `copilot login` (any Copilot plan, the free one included, is enough);
+  - [Codex CLI](https://github.com/openai/codex) (ChatGPT account), then `codex login`;
+  - [Antigravity CLI](https://antigravity.google/) (Google account), then `agy` to sign in;
+  - [Mistral Vibe](https://docs.mistral.ai/vibe/): `uv tool install mistral-vibe`, then `vibe --setup`.
 
 ## Install
 
@@ -125,6 +134,7 @@ Only the update check contacts github.com (can be turned off).
 Freeware, all rights reserved: see `LICENCE.txt` in each release. Third-party components:
 `THIRD-PARTY-NOTICES.txt`.
 
-LMClibot is an independent tool, **not affiliated with Anthropic or GitHub**, nor endorsed by them.
-"Claude" and "Claude Code" are trademarks of Anthropic, PBC. "GitHub" and "GitHub Copilot" are trademarks
-of GitHub, Inc.
+LMClibot is an independent tool, **not affiliated with Anthropic, GitHub, OpenAI, Google or Mistral AI**,
+nor endorsed by them. "Claude" and "Claude Code" are trademarks of Anthropic, PBC. "GitHub" and "GitHub
+Copilot" are trademarks of GitHub, Inc. Codex, Antigravity and Mistral Vibe are trademarks of their
+respective owners.
