@@ -20,7 +20,10 @@ avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
   recherche et les reprend là où tu les avais laissées. Chaque robot a sa couleur ; « Nouvel
   orchestrateur » ouvre un robot de plus pour mener deux chantiers en parallèle.
 - **Mode agent.** Une tâche longue est découpée en secteurs confiés à des sous-agents (des
-  mini-robots apparaissent autour de la tête), puis relue avant de t'être rendue.
+  mini-robots apparaissent autour de la tête), puis relue avant de t'être rendue. L'agent principal,
+  l'Orchestrateur, s'installe avec un profil au choix : « Vibe coding » (un exécutant et un relecteur)
+  ou « Vibe coding avancé » (plus un documentaliste et des spécialistes sécurité, design, architecture
+  et infrastructure), dans la langue de l'installation.
 - **Équipe mixte.** Un orchestrateur sur un moteur peut confier des sous-agents à un autre (un worker
   sur Codex, un reviewer sur Claude…), chacun avec un moteur de secours. Les sous-agents délégués
   s'affichent dans l'essaim comme les autres. Désactivée par défaut, réglée dans la fenêtre Équipe mixte.
@@ -38,8 +41,10 @@ avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
 ## Cinq moteurs
 
 LMClibot n'a aucune intelligence propre et ne demande aucune clé d'API : il pilote un agent déjà
-installé et connecté sur ton poste. Au premier lancement, il détecte les cinq moteurs et propose
-d'installer et de connecter ceux qui manquent, par la commande officielle de chaque éditeur. Tu
+installé et connecté sur ton poste. Au premier lancement, il vérifie le socle (Node.js/npm, uv,
+Git Bash), détecte les cinq moteurs et propose d'installer et de connecter ce qui manque, par la
+commande officielle de chaque éditeur. Chaque moteur part de son modèle par défaut, modifiable
+dans la bulle. Tu
 choisis ensuite le moteur de chaque **nouvelle** session dans la fenêtre Sessions (bouton
 « Moteur »). Une session garde toujours son moteur.
 
