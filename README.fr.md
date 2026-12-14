@@ -2,6 +2,8 @@
 
 # LMClibot
 
+<video src='https://github.com/user-attachments/assets/325b3f7b-4e2f-4f07-a3dd-359c9ff0afdb' width=100%/>></video>
+
 **Ton agent IA de bureau, qui pilote Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI ou Mistral Vibe pour toi.**
 
 LMClibot est un assistant IA en forme de petite goutte de verre qui flotte au-dessus de ton bureau Windows. Tu lui confies une tâche dans
