@@ -4,7 +4,7 @@
 
 **Your desktop AI agent, driving Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI or Mistral Vibe for you.**
 
-LMClibot is Zou, a small glass droplet that floats above your Windows desktop. You give it a task in its bubble: it has
+LMClibot is an AI assistant shaped like a small glass droplet that floats above your Windows desktop. You give it a task in its bubble: it has
 the command-line agent you already use carry it out, shows you the answer
 as it comes, and stops you when a command deserves your say before it runs. All the power of the agent,
 without the terminal.
@@ -20,7 +20,7 @@ without the terminal.
   them where you left off and lets you rename them with the pencil. A cog opens Settings, the configuration
   explorer, Mixed team and About. Each robot has its own color; "New Orchestrator" opens one more robot to run
   two jobs side by side.
-- **Agent mode.** A long task is split into sectors handed to sub-agents (Zou lays each one as a glass bubble in its own color,
+- **Agent mode.** A long task is split into sectors handed to sub-agents (the assistant lays each one as a glass bubble in its own color,
   with its engine's logo), then reviewed before it comes back to you. The main agent, the Orchestrator, comes with a profile
   of your choice: "Vibe coding" (a worker and a reviewer) or "Advanced vibe coding" (plus a researcher and
   security, design, architecture and infrastructure specialists), in the language of the installation.
