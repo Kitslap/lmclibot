@@ -2,6 +2,8 @@
 
 # LMClibot
 
+<video src='https://github.com/user-attachments/assets/3eb80024-42d8-4e55-b845-c062f5b7ca39' width=100%/>></video>
+
 **Your desktop AI agent, driving Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI or Mistral Vibe for you.**
 
 LMClibot is an AI assistant shaped like a small glass droplet that floats above your Windows desktop. You give it a task in its bubble: it has
