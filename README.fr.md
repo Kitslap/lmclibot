@@ -4,9 +4,7 @@
 
 **Ton agent IA de bureau, qui pilote Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI ou Mistral Vibe pour toi.**
 
-<video src='https://github.com/user-attachments/assets/b2ab6b07-c879-4b55-ad8d-7e3c6fcb7f0b' width=100%/>></video>
-
-LMClibot est un petit robot qui flotte au-dessus de ton bureau Windows. Tu lui confies une tâche dans
+LMClibot est Zou, une petite goutte de verre qui flotte au-dessus de ton bureau Windows. Tu lui confies une tâche dans
 sa bulle : il la fait exécuter par l'agent en ligne de commande que tu utilises déjà, te montre la
 réponse au fil de l'eau, et t'arrête quand une commande mérite ton
 avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
@@ -18,11 +16,12 @@ avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
 
 - **Parler à ton agent depuis une bulle.** Réponse en direct, outils utilisés visibles, captures
   d'écran et fichiers à joindre, file de messages pendant que l'agent travaille, bouton Stop.
-- **Garder plusieurs sessions.** La fenêtre Sessions liste tes conversations, les retrouve par
-  recherche et les reprend là où tu les avais laissées. Chaque robot a sa couleur ; « Nouvel
-  orchestrateur » ouvre un robot de plus pour mener deux chantiers en parallèle.
-- **Mode agent.** Une tâche longue est découpée en secteurs confiés à des sous-agents (des
-  mini-robots apparaissent autour de la tête), puis relue avant de t'être rendue. L'agent principal,
+- **Garder plusieurs sessions.** Le sélecteur de sessions liste tes conversations, les retrouve par
+  recherche, les reprend là où tu les avais laissées et te laisse les renommer avec le crayon. Une roue
+  crantée ouvre Réglages, l'explorateur de configurations, Équipe mixte et À propos. Chaque robot a sa
+  couleur ; « Nouvel orchestrateur » ouvre un robot de plus pour mener deux chantiers en parallèle.
+- **Mode agent.** Une tâche longue est découpée en secteurs confiés à des sous-agents (Zou
+  pond chacun sous la forme d'une bulle de verre à sa couleur, avec le logo de son moteur), puis relue avant de t'être rendue. L'agent principal,
   l'Orchestrateur, s'installe avec un profil au choix : « Vibe coding » (un exécutant et un relecteur)
   ou « Vibe coding avancé » (plus un documentaliste et des spécialistes sécurité, design, architecture
   et infrastructure), dans la langue de l'installation.
@@ -33,10 +32,15 @@ avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
   directement dans la bulle. Chaque case décochée est une vraie restriction pour l'agent.
 - **Mode auto, avec garde-fou.** L'agent enchaîne sans te demander, mais les commandes dangereuses
   (suppressions récursives, `git push --force`, `git reset --hard`, formatage d'un disque, `DROP
-  TABLE`…) sont bloquées et te sont soumises.
-- **Mode présentation.** L'agent répond en slides HTML, ouvertes dans une visionneuse, avec un
-  questionnaire final pour lui renvoyer tes décisions.
-- **Thème clair, sombre ou celui de Windows**, choisi à l'installation et modifiable dans Réglages.
+  TABLE`…) sont bloquées et te sont soumises. Les gestes qui t'engagent, comme activer le mode auto, changer de
+  session ou quitter pendant qu'un tour tourne, ou installer une mise à jour en plein tour, te demandent
+  d'abord de faire glisser un curseur jusqu'au bout.
+- **Mode présentation.** L'agent répond en slides HTML dans un gabarit de verre, ouvertes dans une
+  visionneuse. La dernière slide, « Générer une réponse », copie un texte à coller dans la session. Avec
+  Copilot, Codex, Antigravity et Vibe, qui sont en lecture seule en mode supervisé, l'activer demande aussi
+  le mode auto.
+- **Un style verre liquide, en thème clair, sombre ou celui de Windows**, choisi à l'installation et
+  modifiable dans Réglages.
 - **Interface en français ou en anglais**, par défaut celle de Windows, modifiable
   dans Réglages. Tout ce que LMClibot affiche ou envoie à l'agent suit ce choix.
 
@@ -47,7 +51,7 @@ installé et connecté sur ton poste. Au premier lancement, il vérifie le socle
 Git Bash), détecte les cinq moteurs et propose d'installer et de connecter ce qui manque, par la
 commande officielle de chaque éditeur. Chaque moteur part de son modèle par défaut, modifiable
 dans la bulle. Tu
-choisis ensuite le moteur de chaque **nouvelle** session dans la fenêtre Sessions (bouton
+choisis ensuite le moteur de chaque **nouvelle** session dans le sélecteur de sessions (bouton
 « Moteur »). Une session garde toujours son moteur.
 
 | | Claude Code | Copilot CLI | Codex CLI | Antigravity CLI | Mistral Vibe |
@@ -57,7 +61,7 @@ choisis ensuite le moteur de chaque **nouvelle** session dans la fenêtre Sessio
 | Orchestrateur d'Équipe mixte | oui | oui | oui | oui | oui (pas en mode supervisé) |
 | Skills et agents créés dans LMClibot | oui | oui | agents délégués seulement | oui | oui |
 | Ouvrir la session dans un terminal | oui | oui | lecture seule | oui | oui |
-| Dispatch vers le téléphone, catalogues de greffons, connecteurs claude.ai | oui | non | non | non | non |
+| Catalogues de greffons, connecteurs claude.ai | oui | non | non | non | non |
 
 Chaque sous-agent a un modèle par moteur : il prend celui du moteur où il s'exécute, et un triangle
 d'avertissement signale quand ce moteur n'en a pas.
