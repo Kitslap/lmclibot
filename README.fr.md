@@ -4,7 +4,7 @@
 
 **Ton agent IA de bureau, qui pilote Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI ou Mistral Vibe pour toi.**
 
-LMClibot est Zou, une petite goutte de verre qui flotte au-dessus de ton bureau Windows. Tu lui confies une tâche dans
+LMClibot est un assistant IA en forme de petite goutte de verre qui flotte au-dessus de ton bureau Windows. Tu lui confies une tâche dans
 sa bulle : il la fait exécuter par l'agent en ligne de commande que tu utilises déjà, te montre la
 réponse au fil de l'eau, et t'arrête quand une commande mérite ton
 avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
@@ -20,7 +20,7 @@ avis avant de s'exécuter. Toute la puissance de l'agent, sans le terminal.
   recherche, les reprend là où tu les avais laissées et te laisse les renommer avec le crayon. Une roue
   crantée ouvre Réglages, l'explorateur de configurations, Équipe mixte et À propos. Chaque robot a sa
   couleur ; « Nouvel orchestrateur » ouvre un robot de plus pour mener deux chantiers en parallèle.
-- **Mode agent.** Une tâche longue est découpée en secteurs confiés à des sous-agents (Zou
+- **Mode agent.** Une tâche longue est découpée en secteurs confiés à des sous-agents (l'assistant
   pond chacun sous la forme d'une bulle de verre à sa couleur, avec le logo de son moteur), puis relue avant de t'être rendue. L'agent principal,
   l'Orchestrateur, s'installe avec un profil au choix : « Vibe coding » (un exécutant et un relecteur)
   ou « Vibe coding avancé » (plus un documentaliste et des spécialistes sécurité, design, architecture
